@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380">
+  <rect width="1200" height="380" fill="#FAF7F2"/>
+  <g font-family="ui-monospace, 'Cascadia Code', SFMono-Regular, Menlo, Consolas, monospace" font-size="15" letter-spacing="2.5" fill="#6B6459">
+    <text x="64" y="58">DJS</text>
+    <text x="1136" y="58" text-anchor="end">LA PAZ, BOLIVIA · 3,640 M · ES / EN</text>
+  </g>
+  <line x1="64" y1="76" x2="1136" y2="76" stroke="#D9D3CA" stroke-width="1"/>
+  <g font-family="Fraunces, Georgia, 'Times New Roman', serif" font-size="78" fill="#1C1917">
+    <text x="64" y="178">Diego <tspan font-style="italic" fill="#C43A2F">Jauregui</tspan> Salvatierra</text>
+  </g>
+  <text x="64" y="232" font-family="Fraunces, Georgia, 'Times New Roman', serif" font-style="italic" font-size="30" fill="#1C1917">Developer by origin, reliability engineer by trade.</text>
+  <line x1="64" y1="282" x2="1136" y2="282" stroke="#D9D3CA" stroke-width="1"/>
+  <g font-family="ui-monospace, 'Cascadia Code', SFMono-Regular, Menlo, Consolas, monospace" font-size="15" letter-spacing="2.5" fill="#6B6459">
+    <text x="64" y="320">SRE · DEVOPS · INFRASTRUCTURE AS CODE · SECURITY · APPLIED AI</text>
+    <text x="1136" y="320" text-anchor="end" fill="#C43A2F">N.º 01</text>
+  </g>
+</svg>
